@@ -38,6 +38,36 @@ Traficom: Kybermittari spreadsheet (The actual tool)
 
 For this task I had some trouble with my excel, since the tab on my laptop is kind of not working. I tried in the past multiple steps to get it back to working. I constantly have open excel sheets on my desktop open, which can not be closed or edited. With this measure, it was already a blast to open the new excel file.
 
+Setting & Participants
+The assessment workshop takes place at NordicGrid Logistics, a mid-sized supply-chain company. Following the Kybermittari assessment process, the session brings together four people with different backgrounds:
+Aino (Assessment Facilitator / Information Security Specialist): Guides the workshop and explains how Kybermittari scores maturity levels.
+Mikko (Head of Logistics Operations – non-cybersecurity): Knows how warehouse and transport disruptions actually unfold on the floor.
+Sara (Legal & Compliance Counsel – non-cybersecurity): Focuses on regulatory reporting obligations (such as NIS2 and GDPR) and contracts.
+Jonas (IT Service Desk Lead): Handles daily user tickets, phishing reports, and system alerts.
+
+The Discussion
+
+Aino (InfoSec Facilitator): "Let’s move to the RESPONSE domain (Event and Incident Response, Continuity of Operations), specifically Objective 2: Analyze Cybersecurity Events and Declare Incidents. We already agreed that our Level 1 practices (2a and 2b) are implemented, and for Level 2 we have formal criteria written down (2c), a Jira tracking repository (2f), and a stakeholder contact list (2g). Now let’s look at RESPONSE-2d: 'Cybersecurity events are declared to be incidents based on established criteria.' How consistently do we actually apply those criteria?"
+
+Jonas (IT Service Desk Lead): "Honestly, only when something is obviously broken. If a server goes offline, everyone follows the table and declares an incident right away. But last month, three warehouse tablets had suspicious login attempts from abroad, and two dispatchers clicked a convincing supplier phishing link. One shift lead logged it as a low-priority IT ticket, while another escalated it as a security incident."
+
+Mikko (Head of Logistics Operations): "From the operations side, that makes sense—if the loading bay scanners keep working, my team doesn't think of it as an 'incident.' Nobody wants to trigger a major alarm over a suspicious email unless shipments stop."
+
+Sara (Legal & Compliance Counsel): "That’s risky from a legal perspective, though. Under our customer contracts and incident notification timelines, unauthorized access to dispatcher accounts can trigger reporting duties even if the trucks are still rolling. If the criteria are applied inconsistently depending on who is on shift, we cannot call 2d 'mostly implemented.'"
+
+Aino (InfoSec Facilitator): "I agree. Under Kybermittari’s rules, flawed or inconsistent practical execution means we should rate 2d as 2 – Partly implemented, and mark it as a development target for Q3. Now let’s check RESPONSE-2e: 'Cybersecurity incident declaration criteria are updated periodically and according to defined triggers, such as organizational changes, lessons learned from plan execution, or newly identified threats.'"
+
+Mikko (Head of Logistics Operations): "Wait—did anyone update those criteria when we rolled out the new cloud warehouse ERP system six months ago, or when we onboarded our new cold-chain subcontractor?"
+
+Jonas (IT Service Desk Lead): "No. The document still lists our old on-premise server names and doesn't mention third-party cloud API outages at all. We haven't touched it in over a year and a half."
+
+Sara (Legal & Compliance Counsel): "And we certainly didn't update it after last autumn's tabletop exercise, even though we noticed back then that our thresholds for supplier incidents were unclear."
+
+Aino (InfoSec Facilitator): "That makes RESPONSE-2e very clear: 1 – Not implemented. We will add updating the declaration criteria after system or supplier changes as a priority action for Q2. Interestingly, look at what Kybermittari’s calculation model does here: because we still have 3 out of 5 Level 2 practices implemented (60%, which is above the >50% threshold) and 100% of Level 1, Objective RESPONSE-2 still reaches Maturity Indicator Level 2—but flagging 2d and 2e highlights the exact operational blind spots we need to fix next."
+
+<img width="1354" height="666" alt="image" src="https://github.com/user-attachments/assets/25427f41-d337-482e-955a-ce10ab7857b9" />
+
+
 # b) Sucks or succeeds
 "sucks":
 - Only inviting one narrow perspective (e.g., IT alone, as also mentioned in the exercise before): Because Kybermittari covers 11 domains and 52 objectives—including governance, risk, third parties, workforce, and incident response—relying solely on a single technical person produces blind spots in operations, legal, or management. So it is more helpful to cover up multiple positions in one Department.
@@ -57,6 +87,7 @@ There are two particularly obvious models for comparison, since both are even di
 
 1. C2M2 (Cybersecurity Capability Maturity Model – U.S. Department of Energy)
 Kybermittari is directly derived from C2M2 (specifically C2M2 v2.1), making C2M2 its closest direct alternative for maturity-based capability assessment.
+
 - Benefits compared to Kybermittari:
 Stricter maturity scoring: To reach Maturity Indicator Level 2 or 3 in C2M2, an organization must implement 100% of the practices at that level (and lower levels), whereas Kybermittari uses a lighter >50% threshold at levels 2 and 3. This makes C2M2 harder to "pass" with partial gaps.
 International recognition: Widely recognized globally across energy and critical infrastructure sectors without needing translation or local adaptation.
@@ -67,6 +98,7 @@ Missing Finnish/national context: Unlike Kybermittari, C2M2 does not include the
 
 2. NIST Cybersecurity Framework (NIST CSF)
 The NIST CSF (which Kybermittari maps to via its NISTmap and R1/R3 tabs) is one of the most widely used frameworks for structuring, assessing, and communicating cybersecurity posture.
+
 - Benefits compared to Kybermittari:
 Global industry standard: Broadly understood by international partners, auditors, boards, and vendors across virtually all industries.
 Flexible outcome-based structure: Organized around core functions (Identify, Protect, Detect, Respond, Recover) that integrate easily with existing risk management and governance frameworks.
