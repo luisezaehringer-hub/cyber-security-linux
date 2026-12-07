@@ -1,0 +1,3 @@
+# a) SecuDream(tm). Cyber security course ... of my dreams.
+
+The cyber security course is a hands-on, practitioner-led cybersecurity course designed to bridge the gap between attacker tradecraft and real-world defense. Across eight sessions, students move beyond theory through isolated attack-and-defend labs, purple team drills, capture-the-flag investigations, and realistic incident response roleplays. Guided by modern frameworks like MITRE ATT&CK and enriched with guest sessions from frontline security practitioners and CISOs, the course builds the practical intuition, cloud resilience, and crisis decision-making skills needed to protect modern organizations.
